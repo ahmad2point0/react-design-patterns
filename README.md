@@ -15,7 +15,7 @@ An [Agent Skill](https://agentskills.io) that teaches coding agents (Claude Code
 ## Install
 
 ```bash
-npx skills add <your-github-username>/react-design-patterns
+npx skills add ahmad2point0/react-design-patterns
 ```
 
 Or copy manually into your agent's skills directory, e.g. for Claude Code:
